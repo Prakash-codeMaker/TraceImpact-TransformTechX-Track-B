@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TraceImpact | Engineering Change Review</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">TI</div><div><strong>TraceImpact</strong><span>Engineering change analysis</span></div></div>
+    <div class="topbar-right"><span class="env-pill"><i></i> Synthetic environment</span><span class="version">TTX TRACK B · v1.1</span></div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <div><p class="eyebrow">CHANGE CONTROL / IMPACT REVIEW</p><h1>Know what a component change touches.</h1><p class="lede">Trace every affected assembly, test and controlled document - with evidence back to the source records.</p></div>
+      <div class="approval-note"><div class="approval-icon">✓</div><div><strong>Engineer-reviewed by design</strong><span>This demo recommends impact scope; it does not approve or execute an engineering change.</span></div></div>
+    </section>
+    <section class="control-panel">
+      <div class="section-head"><div><p class="eyebrow">01 / CHANGE REQUEST</p><h2>Select or paste a change request</h2></div><span class="dataset-meta" id="datasetMeta">Loading dataset…</span></div>
+      <div class="request-row"><label for="requestSelect">Change request</label><select id="requestSelect"><option>Loading…</option></select><button id="runButton" class="primary">Analyze impact <span>→</span></button></div>
+      <div id="requestDescription" class="request-description">Select a request to inspect its change type and component.</div>
+      <div class="request-editor">
+        <div class="editor-head"><label for="requestJson">Change request JSON</label><button id="restoreRequest" class="secondary" type="button">Restore selected example</button></div>
+        <textarea id="requestJson" class="request-json" rows="8" spellcheck="false" aria-describedby="requestHelp"></textarea>
+        <div id="requestHelp" class="editor-help">Paste or edit a JSON request. The server validates its type, component, replacement/supplier fields and catalogue references before analysis.</div>
+        <div id="requestStatus" class="request-status" role="status" aria-live="polite">Select an example to load its JSON payload.</div>
+      </div>
+    </section>
+    <section id="results" class="results hidden">
+      <div class="section-head results-head"><div><p class="eyebrow">02 / VERIFIED IMPACT</p><h2>Impact assessment</h2></div><div id="runMeta" class="run-meta"></div></div>
+      <div class="metric-grid" id="metrics"></div>
+      <div class="policy-strip" id="policyStrip"></div>
+      <div class="content-grid">
+        <section class="result-panel wide"><div class="panel-head"><div><span class="panel-index">A</span><div><h3>Affected assemblies</h3><p>Direct use and every parent up to the product.</p></div></div><span class="count" id="assemblyCount">0</span></div><div id="assemblyList" class="item-list"></div></section>
+        <section class="result-panel"><div class="panel-head"><div><span class="panel-index">B</span><div><h3>Tests to repeat</h3><p>Assembly-linked and applicable class tests.</p></div></div><span class="count" id="testCount">0</span></div><div id="testList" class="item-list"></div></section>
+        <section class="result-panel"><div class="panel-head"><div><span class="panel-index">C</span><div><h3>Documents to update</h3><p>Assembly-linked and component-class documents.</p></div></div><span class="count" id="documentCount">0</span></div><div id="documentList" class="item-list"></div></section>
+      </div>
+      <div class="audit-panel"><div><span class="eyebrow">TRACEABILITY / CONTROL</span><h3>Evidence and review gate</h3><p id="traceability"></p><div id="evidenceLinks" class="evidence-links"></div></div><div class="review-gate"><span class="gate-icon">!</span><div><strong>Approval required</strong><p>All results must be checked and signed off by a named engineer before a real change is released.</p></div></div></div>
+      <footer class="result-footer"><span>Decision engine: deterministic rules</span><span>LLM role: explanation only · no scope decisions</span><span>Dataset version: <code id="datasetHash"></code></span></footer>
+    </section>
+    <section class="empty-state" id="emptyState"><div class="empty-orbit">↗</div><h2>Ready for an impact review</h2><p>Select a predefined request or paste a JSON change request, then run the deterministic analysis.</p></section>
+    <div class="footer-note">Training prototype · Synthetic data only · Not for production engineering decisions</div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

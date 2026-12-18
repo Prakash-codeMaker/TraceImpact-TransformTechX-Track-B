@@ -1,0 +1,22 @@
+# Python runtime and test artifacts
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+
+# Local credentials/configuration (keep the placeholder template)
+.env
+.env.*
+!.env.example
+
+# Runtime logs and generated ephemeral output
+*.log
+results/run_log.jsonl
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -27,8 +27,10 @@ The offline benchmark makes no model calls. A separate deployed live explanation
 
 ## Reviewer links
 
-- Design note: [docs/DESIGN_NOTE.md](docs/DESIGN_NOTE.md)
-- Technical memo: [docs/TECHNICAL_MEMO.md](docs/TECHNICAL_MEMO.md)
+- Design note (Markdown): [docs/DESIGN_NOTE.md](docs/DESIGN_NOTE.md)
+- Technical memo (Markdown): [docs/TECHNICAL_MEMO.md](docs/TECHNICAL_MEMO.md)
+- AI use log: [AI_LOG.md](AI_LOG.md)
+- Per-request token and cost table: [results/TOKEN_COST_PER_REQUEST.md](results/TOKEN_COST_PER_REQUEST.md)
 - Evaluation report: [results/evaluation_report.md](results/evaluation_report.md)
 - Preflight report: [results/PREFLIGHT_EXECUTION_2026-12-18_FINAL.md](results/PREFLIGHT_EXECUTION_2026-12-18_FINAL.md)
 - Loom: not recorded. `submission/LOOM_SCRIPT.md` is a script, not a recording.
@@ -58,4 +60,4 @@ No separate Day-5 client change message was found in the supplied materials or r
 
 ## Important limitations
 
-This is a synthetic prototype, not a production engineering-change release system. The 100% benchmark result is conditional on the generated data and documented rule interpretation. The limited live interface smoke tests are not broad evidence of model accuracy. Candidate-authored semantic review, browser-level click-through testing, actual human-hours tracking and Loom recording are not claimed. Replacement equivalence is not assessed by the API. The class-linked test/document assumption requires client confirmation. Do not use this project to release real engineering changes; a responsible engineer must validate the results and approve any real change.
+This is a synthetic prototype, not a production engineering-change release system. The 100% benchmark result is conditional on the generated data and documented rule interpretation. The limited live interface smoke tests are not broad evidence of model accuracy. Candidate-authored semantic review, browser-level click-through testing, actual human-hours tracking and Loom recording are not claimed. Replacement equivalence is not assessed by the API. The class-linked test/document assumption requires client confirmation. Live model usage for CR-002 through CR-014 has not been measured; see the per-request token/cost report. Do not use this project to release real engineering changes; a responsible engineer must validate the results and approve any real change.

@@ -27,6 +27,8 @@ The offline benchmark makes no model calls. A separate deployed live explanation
 
 ## Reviewer links
 
+- Design Note PDF: [docs/DESIGN_NOTE.pdf](docs/DESIGN_NOTE.pdf)
+- Technical Memo PDF: [docs/TECHNICAL_MEMO.pdf](docs/TECHNICAL_MEMO.pdf)
 - Design note (Markdown): [docs/DESIGN_NOTE.md](docs/DESIGN_NOTE.md)
 - Technical memo (Markdown): [docs/TECHNICAL_MEMO.md](docs/TECHNICAL_MEMO.md)
 - AI use log: [AI_LOG.md](AI_LOG.md)
